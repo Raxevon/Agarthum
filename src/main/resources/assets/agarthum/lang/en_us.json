@@ -1,0 +1,16 @@
+{
+  "itemgroup.agarthum.agarthum_items": "Agarthum Items",
+  "itemgroup.agarthum.agarthum_blocks": "Agarthum Blocks",
+
+  "item.agarthum.raw_nickel": "Raw Nickel",
+  "item.agarthum.nickel_ingot": "Nickel Ingot",
+  "item.agarthum.bone_steel": "Bone Steel",
+
+  "item.agarthum.wayknife": "Wayknife",
+
+  "entity.agarthum.wayknife": "Wayknife",
+
+  "block.agarthum.nickel_ore": "Nickel Ore",
+  "block.agarthum.nickel_deepslate_ore": "Nickel Deepslate Ore",
+  "block.agarthum.nickel_block": "Nickel Block"
+}
